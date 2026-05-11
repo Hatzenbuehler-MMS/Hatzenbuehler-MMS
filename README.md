@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Paul
 - 👀 I’m interested in Programming
-- 🌱 I’m currently learning Java 
+- 🌱 I’m currently learning Python
 - 💞️ I’m looking to collaborate on new projects
 - 📫 You can contact me via Mail
 - 😄 Pronouns: he / him
