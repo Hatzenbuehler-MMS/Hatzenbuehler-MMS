@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Paul
 - 👀 I’m interested in Programming
-- 🌱 I’m currently learning Python and SQL
+- 🌱 I’m currently learning ansible playbooks / yaml
 - 💞️ I’m looking to collaborate on new projects
 - 📫 You can contact me via Mail or Teams
 - 😄 Pronouns: he / him
